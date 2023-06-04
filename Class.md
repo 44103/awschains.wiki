@@ -23,11 +23,9 @@ classDiagram
    }
    class ReadBase {
       <<abstract>>
-      # key _key_condition_exp
       # List[str] _projection_exps
       # bool _consistent_read
 
-      + key_condition_exp(key): self
       + projection_exp(str): self
       + consistent_read(bool): self
    }
@@ -54,8 +52,10 @@ classDiagram
       + iter(): List[dict]
    }
    class Query {
+      # key _key_condition_exp
       # bool _scan_index_forward
 
+      + key_condition_exp(key): self
       + asc(): self
       + desc(): self
       + iter(): List[dict]
