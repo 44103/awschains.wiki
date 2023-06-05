@@ -41,11 +41,13 @@ classDiagram
       <<abstract>>
       # key _filter_exp
       # int _limit
+      # Enum[str] _select
       # str _exclusive_start_key
 
       + limit(int): self
       # _create_requests(): dict
       + iter()* List[dict]
+      + count(): int
       + run(): List[dict]
    }
    class Scan {
