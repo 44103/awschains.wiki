@@ -56,6 +56,8 @@ classDiagram
       # bool _scan_index_forward
 
       + key_condition_exp(key): self
+      + partition_key_exp(key): self
+      + sort_key_exp(key): self
       + asc(): self
       + desc(): self
       + iter(): List[dict]
