@@ -60,6 +60,7 @@ classDiagram
       + sort_key_exp(key): self
       + asc(): self
       + desc(): self
+      # _create_requests(): dict
       + iter(): List[dict]
    }
 
